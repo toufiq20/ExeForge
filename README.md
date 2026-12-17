@@ -1,5 +1,8 @@
+<p align="center">
+  <img src="icon.png" alt="ExeForge icon" width="128">
+</p>
 
-# ExeForge
+<h1 align="center">ExeForge</h1>
 
 **Drop a source `.zip` in, get a Windows `.exe` out.**
 
@@ -8,6 +11,8 @@
 ExeForge is a desktop app for Windows that turns a zipped source project into an `.exe` without typing build commands. It detects whether the project is Node.js, Python or C/C++, runs the matching build tool, and shows every line of output in an amber terminal-style window.
 
 It is built with Electron.
+
+![ExeForge Terminal tab, ready for a zip file](terminal.png)
 
 ### Features
 
@@ -32,6 +37,12 @@ ExeForge does not include compilers or runtimes. Install only what your projects
 
 An internet connection is needed when a build has to download packages.
 
+### Toolchain check
+
+Open **Settings** to see which tools ExeForge can find on your PC. A missing tool only matters if your project needs it.
+
+![Toolchain check in the Settings tab](toolchain-check.png)
+
 ## How to use
 
 1. **Zip your source code.** Put `package.json`, your `.py` files or your `.c`/`.cpp` files at the top of the zip, or inside a single folder. Leave out `node_modules` to keep it small.
@@ -50,11 +61,19 @@ An internet connection is needed when a build has to download packages.
 4. **Click Build .exe** (or press `Ctrl+Enter`) and watch the log. Press `Esc` to cancel.
 5. **Get your app.** When the build succeeds, use **Show in folder**, **Run it** or **Copy path**. The default output folder is `Documents\ExeForge\output`.
 
+### Browsing your files
+
+After you drop a zip, open the **Explorer** tab to see the project tree. Click a file to preview it.
+
+![Explorer tab with project tree and preview panes](explorer.png)
+
 ### Building several projects
 
 - Click **+ Queue** to add the current project, then add more.
 - If you drop several zips at once, the first one opens in the form and the others go to the queue. Click **+ Queue** to include the first one too.
 - Open **Batch Queue** and click **Build all**. This also rebuilds finished items, so click **clear finished** first if you don’t want that.
+
+![Batch Queue tab](batch-queue.png)
 
 ### Keyboard shortcuts
 
